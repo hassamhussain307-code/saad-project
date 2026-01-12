@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Voting System</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(to right, #dfe9f3, #ffffff);
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, #2a5298, #1e3c72);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        /* Navbar */
+        nav {
+            background: #2c3e50;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        /* Container */
+        .container {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px auto;
+            width: 320px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        /* Buttons */
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e8449;
+        }
+
+        /* Results */
+        #result p {
+            font-size: 18px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Online Voting System</h1>
+    <p>Secure • Simple • Reliable</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#vote">Vote</a>
+    <a href="#result">Result</a>
+</nav>
+
+<div class="container" id="home">
+    <h2>Welcome</h2>
+    <p>This Online Voting System allows users to cast their votes easily and securely.</p>
+</div>
+
+<div class="container" id="vote">
+    <h2>Cast Your Vote</h2>
+
+    <div class="card">
+        <h3>Candidate A</h3>
+        <button onclick="voteA()">Vote</button>
+    </div>
+
+    <div class="card">
+        <h3>Candidate B</h3>
+        <button onclick="voteB()">Vote</button>
+    </div>
+</div>
+
+<div class="container" id="result">
+    <h2>Voting Results</h2>
+    <p>Candidate A Votes: <span id="countA">0</span></p>
+    <p>Candidate B Votes: <span id="countB">0</span></p>
+</div>
+
+<footer>
+    © 2026 Online Voting System
+</footer>
+
+<script>
+    let countA = 0;
+    let countB = 0;
+
+    function voteA() {
+        countA++;
+        document.getElementById("countA").innerText = countA;
+        alert("Thank you for voting Candidate A!");
+    }
+
+    function voteB() {
+        countB++;
+        document.getElementById("countB").innerText = countB;
+        alert("Thank you for voting Candidate B!");
+    }
+</script>
+
+</body>
+</html>
